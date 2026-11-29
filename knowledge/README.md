@@ -14,7 +14,7 @@ Mỗi section của khóa Stephane Maarek là **một thư mục riêng**. Trong
 | 04 | Storage | [04-storage/](04-storage/) | 3 | ✅ |
 | 05 | Caching | [05-caching/](05-caching/) | 3 | ✅ |
 | 06 | Databases | [06-databases/](06-databases/) | 3 | ✅ |
-| 07 | Service Communication | – | 4 | ⏳ |
+| 07 | Service Communication | [07-service-communication/](07-service-communication/) | 4 | ✅ |
 | 08 | Data Engineering | – | 4 | ⏳ |
 | 09 | Monitoring | – | 4 | ⏳ |
 | 10 | Deployment & Instance Management | – | 4 | ⏳ |
