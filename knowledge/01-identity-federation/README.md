@@ -29,6 +29,7 @@
 | 11 | AWS Control Tower | [11-aws-control-tower.md](11-aws-control-tower.md) |
 | 12 | AWS Resource Access Manager (RAM) | [12-aws-ram.md](12-aws-ram.md) |
 | ⭐ | **Tổng kết, so sánh & tip nhớ nhanh** | [TONG-KET.md](TONG-KET.md) |
+| 📝 | **20 câu hỏi ôn tập** | [ON-TAP.md](ON-TAP.md) |
 
 ## Cheat-sheet: Tình huống → Giải pháp
 

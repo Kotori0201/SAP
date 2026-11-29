@@ -22,6 +22,7 @@
 | 3 | RDS | [03-rds.md](03-rds.md) |
 | 4 | Aurora (+ 🆕 DSQL, Limitless) | [04-aurora.md](04-aurora.md) |
 | ⭐ | **Tổng kết, so sánh & tip nhớ nhanh** | [TONG-KET.md](TONG-KET.md) |
+| 📝 | **20 câu hỏi ôn tập** | [ON-TAP.md](ON-TAP.md) |
 
 ## Cheat-sheet: Tình huống → Giải pháp
 

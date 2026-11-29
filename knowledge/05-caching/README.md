@@ -22,6 +22,7 @@
 | 3 | Amazon ElastiCache | [03-elasticache.md](03-elasticache.md) |
 | 4 | Xử lý tải cực lớn | [04-xu-ly-tai-cuc-lon.md](04-xu-ly-tai-cuc-lon.md) |
 | ⭐ | **Tổng kết, so sánh & tip nhớ nhanh** | [TONG-KET.md](TONG-KET.md) |
+| 📝 | **20 câu hỏi ôn tập** | [ON-TAP.md](ON-TAP.md) |
 
 ## Cheat-sheet: Tình huống → Giải pháp
 

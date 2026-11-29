@@ -22,6 +22,7 @@
 | 3 | Amazon MQ | [03-amazon-mq.md](03-amazon-mq.md) |
 | 4 | SNS | [04-sns.md](04-sns.md) |
 | ⭐ | **Tổng kết, so sánh & tip nhớ nhanh** | [TONG-KET.md](TONG-KET.md) |
+| 📝 | **20 câu hỏi ôn tập** | [ON-TAP.md](ON-TAP.md) |
 
 ## Cheat-sheet: Tình huống → Giải pháp
 
