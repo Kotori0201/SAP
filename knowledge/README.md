@@ -17,9 +17,11 @@ Mỗi section của khóa Stephane Maarek là **một thư mục riêng**. Trong
 | 06 | Databases | [06-databases/](06-databases/) | 3 | ✅ |
 | 07 | Service Communication | [07-service-communication/](07-service-communication/) | 4 | ✅ |
 | 08 | Data Engineering | [08-data-engineering/](08-data-engineering/) | 4 | ✅ |
-| 09 | Monitoring | – | 4 | ⏳ |
-| 10 | Deployment & Instance Management | – | 4 | ⏳ |
-| 11 | Cost Control | – | 5 | ⏳ |
-| 12 | Migration | – | 5 | ⏳ |
-| 13 | VPC / Networking | – | 2 | ⏳ |
-| 14 | Disaster Recovery | – | 5 | ⏳ |
+| 09 | Monitoring | [09-monitoring/](09-monitoring/) | 4 | ✅ |
+| 10 | Deployment & Instance Management | [10-deployment-instance-management/](10-deployment-instance-management/) | 4 | ✅ |
+| 11 | Cost Control | [11-cost-control/](11-cost-control/) | 5 | ✅ |
+| 12 | Migration & Disaster Recovery | [12-migration-dr/](12-migration-dr/) | 5 | ✅ |
+| 13 | VPC & Networking | [13-vpc/](13-vpc/) | 2 | ✅ |
+| 14 | Machine Learning & GenAI (🆕 Bedrock, AgentCore) | [14-machine-learning-genai/](14-machine-learning-genai/) | 6 | ✅ |
+| 15 | Other Services & Chiến lược làm bài | [15-other-services/](15-other-services/) | 7 | ✅ |
+| 🎯 | **Mock Exam 75 câu (như thi thật)** | [../mock-exam/](../mock-exam/) | 7–9 | ✅ |
