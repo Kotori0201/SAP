@@ -28,6 +28,9 @@
 
 ## Nguồn đề gợi ý
 
+- 🎯 **Mock exam tự biên soạn trong repo**: [`mock-exam/`](mock-exam/) – dùng cho **Đề full #1** (27–28/12) hoặc làm thêm
+
+
 - Bộ đề SAP của Stephane Maarek trên Udemy (Samsung U / Udemy Business) — viết cho C02, dùng cho kiến thức cốt lõi
 - Tutorials Dojo SAP practice exams (C02, đã thông báo cập nhật C03)
 - AWS Skill Builder — Official Practice Question Set cho SAP-C03 (kiểm tra đã phát hành chưa)
