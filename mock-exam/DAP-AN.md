@@ -9,42 +9,42 @@
 | Câu | Đáp án | Domain | Câu | Đáp án | Domain | Câu | Đáp án | Domain |
 |---|---|---|---|---|---|---|---|---|
 | 1 | **B** | D2 | 26 | **D** | D5 | 51 | **D** | D2 |
-| 2 | **C** | D1 | 27 | **A** | D2 | 52 | **A** | D4 |
+| 2 | **C** | D1 | 27 | **A** | D2 | 52 | **A** | D5 |
 | 3 | **C** | D4 | 28 | **C** | D4 | 53 | **B** | D1 |
 | 4 | **B, C** | D3 | 29 | **B** | D1 | 54 | **C** | D3 |
 | 5 | **A** | D2 | 30 | **A** | D3 | 55 | **A** | D2 |
-| 6 | **B** | D1 | 31 | **B** | D2 | 56 | **C** | D4 |
+| 6 | **B** | D1 | 31 | **B** | D2 | 56 | **C** | D1 |
 | 7 | **D** | D2 | 32 | **C** | D5 | 57 | **D** | D1 |
 | 8 | **B** | D4 | 33 | **A** | D1 | 58 | **B** | D2 |
-| 9 | **A** | D5 | 34 | **D** | D4 | 59 | **A** | D3 |
+| 9 | **A** | D5 | 34 | **D** | D4 | 59 | **A** | D5 |
 | 10 | **C** | D1 | 35 | **B** | D3 | 60 | **C** | D2 |
 | 11 | **B** | D3 | 36 | **C** | D2 | 61 | **B** | D4 |
-| 12 | **A** | D2 | 37 | **A** | D1 | 62 | **D** | D4 |
+| 12 | **A** | D2 | 37 | **A** | D1 | 62 | **D** | D5 |
 | 13 | **A, C** | D4 | 38 | **B** | D5 | 63 | **A** | D2 |
-| 14 | **D** | D1 | 39 | **C** | D4 | 64 | **C** | D3 |
-| 15 | **B** | D5 | 40 | **B** | D4 | 65 | **B** | D5 |
+| 14 | **D** | D1 | 39 | **C** | D4 | 64 | **C** | D1 |
+| 15 | **B** | D5 | 40 | **B** | D5 | 65 | **B** | D5 |
 | 16 | **C** | D2 | 41 | **A** | D3 | 66 | **A** | D1 |
 | 17 | **A** | D1 | 42 | **A, C** | D2 | 67 | **D** | D4 |
 | 18 | **C** | D3 | 43 | **D** | D4 | 68 | **B** | D2 |
 | 19 | **B** | D4 | 44 | **C** | D2 | 69 | **C** | D3 |
 | 20 | **A** | D5 | 45 | **B** | D1 | 70 | **A** | D5 |
 | 21 | **D** | D1 | 46 | **A** | D2 | 71 | **C** | D1 |
-| 22 | **B** | D2 | 47 | **D** | D3 | 72 | **B** | D4 |
-| 23 | **A** | D4 | 48 | **A** | D4 | 73 | **D** | D2 |
+| 22 | **B** | D2 | 47 | **D** | D3 | 72 | **B** | D5 |
+| 23 | **A** | D1 | 48 | **A** | D4 | 73 | **D** | D2 |
 | 24 | **C** | D3 | 49 | **C** | D1 | 74 | **A** | D3 |
 | 25 | **B** | D1 | 50 | **B** | D5 | 75 | **B** | D5 |
 
-**Domain:** **D1** Cloud-native architecture · **D2** Security, compliance & governance · **D3** Cost-optimized architecture · **D4** Resilience, migration & business continuity · **D5** Operational excellence & automation
+**Domain:** **D1** Architecture design built for the cloud · **D2** Security, compliance & governance · **D3** Cost-optimized architecture · **D4** Resilience, migration & business continuity · **D5** Operational excellence & automation
 
 ## 2. Chấm điểm theo domain
 
 | Domain | Số câu | Số câu đúng của bạn | Tỷ lệ |
 |---|---|---|---|
-| D1 – Cloud-native architecture | 16 |  |  |
-| D2 – Security, compliance & governance | 19 |  |  |
-| D3 – Cost-optimized architecture | 13 |  |  |
-| D4 – Resilience, migration & business continuity | 17 |  |  |
-| D5 – Operational excellence & automation | 10 |  |  |
+| D1 – Architecture design built for the cloud (25%) | 19 |  |  |
+| D2 – Security, compliance & governance (25%) | 19 |  |  |
+| D3 – Cost-optimized architecture (15%) | 11 |  |  |
+| D4 – Resilience, migration & business continuity (15%) | 11 |  |  |
+| D5 – Operational excellence & automation (20%) | 15 |  |  |
 | **Tổng** | **75** |  |  |
 
 | Tỷ lệ đúng | Đánh giá |
@@ -189,9 +189,9 @@ Mô hình hybrid DNS chuẩn: **inbound endpoint** cho on-prem hỏi vào AWS, *
 
 📚 Ôn lại: [02-security](../knowledge/02-security/README.md)
 
-### Câu 23 — Đáp án: **A** · D4
+### Câu 23 — Đáp án: **A** · D1
 
-**S3 File Gateway (SMB + AD)** giữ giao thức file share quen thuộc, cache cục bộ, dữ liệu trên S3, lifecycle sang Glacier. B là block iSCSI; C là băng từ ảo; D chỉ đồng bộ, người dùng không truy cập file share trên S3.
+**S3 File Gateway (SMB + AD)** giữ giao thức file share quen thuộc, cache cục bộ, dữ liệu trên S3, lifecycle sang Glacier. B là block iSCSI; C là băng từ ảo; D chỉ đồng bộ, người dùng không truy cập file share trên S3. (C03 xếp đồng bộ dữ liệu hybrid vào task 1.3.)
 
 📚 Ôn lại: [12-migration-dr](../knowledge/12-migration-dr/README.md)
 
@@ -291,11 +291,11 @@ Theo mẫu truy cập: IA sau 30 ngày, Glacier Flexible sau 90 ngày, **Deep Ar
 
 📚 Ôn lại: [12-migration-dr](../knowledge/12-migration-dr/README.md)
 
-### Câu 40 — Đáp án: **B** · D4
+### Câu 40 — Đáp án: **B** · D5
 
-**DocumentDB** tương thích MongoDB API, 3 AZ, managed → ít đổi code; migrate bằng **DMS**. A, C, D đều phải viết lại tầng dữ liệu.
+**CloudFormation Hooks** chạy **trước khi** CloudFormation tạo/sửa tài nguyên và làm stack thất bại nếu vi phạm (policy as code, proactive); StackSets triển khai hook cho toàn Organization. A, C chỉ **phát hiện/sửa sau** khi tài nguyên đã tồn tại (và mã hóa storage không bật được tại chỗ); D không tự động, dễ sót.
 
-📚 Ôn lại: [08-data-engineering](../knowledge/08-data-engineering/README.md)
+📚 Ôn lại: [16-c03-bo-sung/08-ops-devsecops-observability-c03](../knowledge/16-c03-bo-sung/08-ops-devsecops-observability-c03.md)
 
 ### Câu 41 — Đáp án: **A** · D3
 
@@ -363,11 +363,11 @@ Pipeline cross-account cần: **role ở account đích** cho Tooling assume, **
 
 📚 Ôn lại: [02-security](../knowledge/02-security/README.md)
 
-### Câu 52 — Đáp án: **A** · D4
+### Câu 52 — Đáp án: **A** · D5
 
-Health checker Route 53 nằm ngoài VPC → với tài nguyên private dùng **health check dựa trên CloudWatch Alarm**. B health checker không tới được IP private; C, D không giải quyết.
+**Application Signals** tự thu SLI (latency, lỗi, khả dụng) từ request thật, có **service map**, quản lý **SLO** và alarm **burn rate**, auto-instrument nên ít công. B chỉ đo request giả lập, không phản ánh toàn bộ traffic; C tự làm, tốn công; D đo phía trình duyệt, không phải SLO từng service backend.
 
-📚 Ôn lại: [03-compute-load-balancing](../knowledge/03-compute-load-balancing/README.md)
+📚 Ôn lại: [16-c03-bo-sung/08-ops-devsecops-observability-c03](../knowledge/16-c03-bo-sung/08-ops-devsecops-observability-c03.md)
 
 ### Câu 53 — Đáp án: **B** · D1
 
@@ -387,9 +387,9 @@ Thực thi tập trung bằng **policy**: giới hạn resource ARN model đư�
 
 📚 Ôn lại: [14-machine-learning-genai](../knowledge/14-machine-learning-genai/README.md)
 
-### Câu 56 — Đáp án: **C** · D4
+### Câu 56 — Đáp án: **C** · D1
 
-**Site-to-Site VPN backup** qua Internet là dự phòng rẻ, **BGP** tự chuyển route khi DX lỗi. A đắt hơn và cùng location vẫn chung điểm lỗi; B, D không phải kết nối on-prem site-to-site.
+**Site-to-Site VPN backup** qua Internet là dự phòng rẻ, **BGP** tự chuyển route khi DX lỗi. A đắt hơn và cùng location vẫn chung điểm lỗi; B, D không phải kết nối on-prem site-to-site. (C03 xếp hybrid connectivity có failover vào task 1.3.)
 
 📚 Ôn lại: [13-vpc](../knowledge/13-vpc/README.md)
 
@@ -405,11 +405,11 @@ Thực thi tập trung bằng **policy**: giới hạn resource ARN model đư�
 
 📚 Ôn lại: [15-other-services](../knowledge/15-other-services/README.md)
 
-### Câu 59 — Đáp án: **A** · D3
+### Câu 59 — Đáp án: **A** · D5
 
-Management account có thể **tắt chia sẻ RI/SP discount** cho từng account. B, D không giải quyết; C quá cực đoan.
+**Cross-account subscription → Firehose → S3** gom gần real-time, lưu lâu dài rẻ nhờ **S3 lifecycle**, truy vấn bằng **Athena**. B lưu 7 năm trong CloudWatch Logs rất đắt; C không gần real-time và export task bị giới hạn đồng thời; D chỉ chứa sự kiện API, không phải log ứng dụng.
 
-📚 Ôn lại: [11-cost-control](../knowledge/11-cost-control/README.md)
+📚 Ôn lại: [09-monitoring/02-cloudwatch-logs](../knowledge/09-monitoring/02-cloudwatch-logs.md)
 
 ### Câu 60 — Đáp án: **C** · D2
 
@@ -423,11 +423,11 @@ Management account có thể **tắt chia sẻ RI/SP discount** cho từng accou
 
 📚 Ôn lại: [05-caching](../knowledge/05-caching/README.md)
 
-### Câu 62 — Đáp án: **D** · D4
+### Câu 62 — Đáp án: **D** · D5
 
-**S3 Adapter** nhanh hơn nhiều so với file interface (khoảng 250–400 MB/s so với 25–40 MB/s), **ghi song song** và **gom file nhỏ** là các cách hiệu quả nhất. A không cải thiện I/O; B mất mục đích dùng Snowball; C chậm hơn.
+Đây là **controlled remediation**: SSM có sẵn **rate control** (MaxConcurrency) và **ngưỡng lỗi** (MaxErrors) để dừng khi có sự cố; EventBridge tự kích hoạt runbook. A không có giới hạn an toàn và cần mở SSH; B gây gián đoạn toàn bộ; C vi phạm yêu cầu 10%/3%.
 
-📚 Ôn lại: [12-migration-dr](../knowledge/12-migration-dr/README.md)
+📚 Ôn lại: [16-c03-bo-sung/08-ops-devsecops-observability-c03](../knowledge/16-c03-bo-sung/08-ops-devsecops-observability-c03.md)
 
 ### Câu 63 — Đáp án: **A** · D2
 
@@ -435,9 +435,9 @@ Management account có thể **tắt chia sẻ RI/SP discount** cho từng accou
 
 📚 Ôn lại: [02-security](../knowledge/02-security/README.md)
 
-### Câu 64 — Đáp án: **C** · D3
+### Câu 64 — Đáp án: **C** · D1
 
-**FSx for Windows File Server**: SMB, NTFS ACL, AD, **Multi-AZ**, **HDD** rẻ cho tài liệu văn phòng. A EFS không hỗ trợ SMB/Windows; B Lustre cho HPC; D tự quản lý, HA phức tạp.
+**FSx for Windows File Server**: SMB, NTFS ACL, AD, **Multi-AZ**, **HDD** rẻ cho tài liệu văn phòng. A EFS không hỗ trợ SMB/Windows; B Lustre cho HPC; D tự quản lý, HA phức tạp. (C03 xếp chọn storage theo access pattern vào task 1.5.)
 
 📚 Ôn lại: [04-storage](../knowledge/04-storage/README.md)
 
@@ -483,11 +483,11 @@ Lambda trong VPC **không có IP public** → ra Internet qua **NAT Gateway có 
 
 📚 Ôn lại: [14-machine-learning-genai](../knowledge/14-machine-learning-genai/README.md)
 
-### Câu 72 — Đáp án: **B** · D4
+### Câu 72 — Đáp án: **B** · D5
 
-DMS **không hỗ trợ OpenSearch/Elasticsearch làm nguồn**; cách chuẩn là **snapshot lên S3 rồi restore** (hoặc reindex/OpenSearch Ingestion). A sai; C, D không phù hợp.
+DevSecOps: **quét trong pipeline** (Inspector) chặn image lỗi trước khi deploy, **ký artifact** (Signer) và **kiểm tra chữ ký khi chạy** bảo đảm nguồn gốc. A không chặn và quá chậm; C tag immutability không chứng minh nguồn gốc (và `latest` không nên immutable); D phát hiện hành vi lúc chạy, không ngăn CVE trước deploy.
 
-📚 Ôn lại: [12-migration-dr](../knowledge/12-migration-dr/README.md)
+📚 Ôn lại: [16-c03-bo-sung/08-ops-devsecops-observability-c03](../knowledge/16-c03-bo-sung/08-ops-devsecops-observability-c03.md)
 
 ### Câu 73 — Đáp án: **D** · D2
 

@@ -2,6 +2,8 @@
 
 [⬅ Về mục lục section](README.md)
 
+> ⛔ **Ngoài phạm vi SAP-C03:** **Data Exchange** đã bị bỏ khỏi danh sách in-scope. **Transfer Family vẫn cần học** (task 1.3). Giữ lại để tham khảo, ưu tiên thấp; có thể gặp làm phương án nhiễu. Xem [00-sap-c02-vs-c03.md](../00-sap-c02-vs-c03.md).
+
 ## 📖 Định nghĩa
 
 | Thuật ngữ | Định nghĩa |
@@ -13,7 +15,7 @@
 
 ## Nội dung chính
 
-### AWS Data Exchange
+### AWS Data Exchange ⛔
 
 > 📖 **Định nghĩa:** Xem bảng trên.
 

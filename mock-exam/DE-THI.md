@@ -323,12 +323,12 @@ Công ty cần chuyển 2 PB dữ liệu lưu trữ từ on-prem lên S3 Glacier
 - D. Lắp Direct Connect mới 10 Gbps.
 
 ### Câu 40
-Ứng dụng dùng MongoDB tự vận hành trên EC2. Công ty muốn chuyển sang dịch vụ managed, tương thích MongoDB API, sẵn sàng cao trên 3 AZ, ít thay đổi code nhất. Chọn?
+Đội nền tảng quản lý 120 account bằng CloudFormation (pipeline và StackSets). Quy định mới: mọi RDS DB instance phải bật Multi-AZ và mã hóa storage; stack vi phạm phải **bị từ chối trước khi tài nguyên được tạo**, áp dụng cho mọi account. Giải pháp nào ít vận hành nhất?
 
-- A. Amazon DynamoDB, viết lại tầng truy cập dữ liệu.
-- B. Amazon DocumentDB, dùng AWS DMS để migrate dữ liệu.
-- C. Amazon Aurora PostgreSQL với cột JSONB.
-- D. Amazon Keyspaces.
+- A. AWS Config managed rule kèm auto-remediation bằng SSM Automation để bật Multi-AZ và mã hóa sau khi tạo.
+- B. CloudFormation Hooks dùng Guard rule kiểm tra `AWS::RDS::DBInstance`, chế độ FAIL, kích hoạt ở mọi account bằng StackSets.
+- C. Security Hub CSPM với tiêu chuẩn AWS Foundational Security Best Practices, gửi finding cho đội ứng dụng.
+- D. Bắt buộc review template thủ công trước mỗi lần merge.
 
 ### Câu 41
 Công ty có 40 account sandbox cho developer. Khi chi phí tháng của một account vượt ngân sách, phải tự động chặn việc tạo instance mới trong account đó, đồng thời thông báo cho chủ account. Ít vận hành nhất?
@@ -420,12 +420,12 @@ Yêu cầu tuân thủ: private key TLS của website **không bao giờ rời t
 - D. AWS CloudHSM với SSL/TLS offload cho NGINX.
 
 ### Câu 52
-Route 53 failover routing cần health check cho một ứng dụng nội bộ chỉ có IP private trong VPC. Health checker của Route 53 không truy cập được. Chọn?
+Công ty chạy 40 microservice trên Amazon EKS và Amazon ECS. Đội SRE muốn định nghĩa SLO cho từng service (99,9% request thành công và p99 latency dưới 500 ms trong 30 ngày), cảnh báo khi error budget bị tiêu hao nhanh và xem service map các phụ thuộc. Yêu cầu ít công instrument nhất. Chọn?
 
-- A. Tạo CloudWatch Alarm theo metric sức khỏe của ứng dụng và dùng health check dựa trên CloudWatch Alarm.
-- B. Mở Security Group cho IP health checker vào IP private.
-- C. Dùng multivalue answer routing.
-- D. Calculated health check trên IP private.
+- A. Bật Amazon CloudWatch Application Signals (auto-instrumentation qua CloudWatch agent/AWS Distro for OpenTelemetry), tạo SLO cho từng service và alarm theo burn rate.
+- B. Tạo CloudWatch Synthetics canary gọi từng API mỗi phút và đặt alarm theo tỷ lệ thành công của canary.
+- C. Thêm code đẩy custom metric latency từ mỗi service, viết Lambda chạy hằng giờ để tính error budget.
+- D. Bật CloudWatch RUM trên frontend web.
 
 ### Câu 53
 Công ty bán API cho khách hàng theo gói Basic (10 request/giây, 10.000 request/ngày) và Premium (100 request/giây, không giới hạn quota). API dùng API Gateway REST. Chọn?
@@ -476,12 +476,12 @@ Công ty dùng Direct Connect 10 Gbps làm kết nối chính tới VPC. Cần �
 - D. AWS Config rule `s3-bucket-public-read-prohibited`.
 
 ### Câu 59
-Trong Organization, Reserved Instances mua cho account Production đang bị account Sandbox "dùng mất" giảm giá. Cách xử lý đúng?
+Organization có 80 account. Yêu cầu: log ứng dụng trong CloudWatch Logs của mọi account phải được gom **gần thời gian thực** về account Log Archive, lưu **7 năm** với chi phí thấp, và truy vấn được bằng SQL khi điều tra sự cố. Chọn?
 
-- A. Từ management account, tắt chia sẻ RI và Savings Plans discount cho account Sandbox.
-- B. Chuyển RI sang account Sandbox.
-- C. Dùng SCP chặn Sandbox chạy EC2.
-- D. Bán RI trên Marketplace.
+- A. Tạo subscription filter (hoặc account-level subscription policy) ở mỗi account gửi tới CloudWatch Logs destination trong account Log Archive → Amazon Data Firehose → S3, lifecycle chuyển sang lớp Glacier sau 90 ngày; truy vấn bằng Athena.
+- B. Giữ log tại từng account với retention 7 năm, dùng CloudWatch cross-account observability để xem tập trung.
+- C. Lambda chạy hằng ngày gọi `CreateExportTask` ở mọi account để xuất log sang S3.
+- D. Bật CloudTrail organization trail ghi vào account Log Archive.
 
 ### Câu 60
 GuardDuty báo một IAM role có hành vi bất thường. Đội bảo mật cần điều tra: role này đã gọi API gì, từ IP nào, liên quan tới instance nào trong 2 tuần qua, dưới dạng trực quan. Chọn?
@@ -500,12 +500,12 @@ Website tĩnh trên S3 ở `us-east-1` phục vụ qua CloudFront. Yêu cầu we
 - D. Bật S3 Versioning.
 
 ### Câu 62
-Công ty đang chép 80 TB vào Snowball Edge qua file interface (NFS), tốc độ chỉ khoảng 30 MB/s, nhiều file rất nhỏ. Cách tăng tốc phù hợp nhất?
+Amazon Inspector phát hiện một CVE nghiêm trọng ảnh hưởng 4.000 EC2 instance chạy sau nhiều Auto Scaling group. Công ty muốn **tự động vá** khi có finding, nhưng mỗi lúc chỉ được vá **tối đa 10%** số instance và phải **dừng ngay** nếu quá **3%** instance vá lỗi; kết quả gửi cho đội vận hành. Chọn?
 
-- A. Đổi sang Snowball Edge Compute Optimized.
-- B. Upload qua Internet song song.
-- C. Chép tuần tự từng file để tránh xung đột.
-- D. Dùng S3 Adapter for Snowball, ghi song song từ nhiều host và gom file nhỏ thành archive lớn.
+- A. Lambda nhận finding và SSH song song vào toàn bộ instance để chạy lệnh cập nhật.
+- B. Cập nhật launch template sang AMI mới và terminate toàn bộ instance cùng lúc.
+- C. Patch Manager với maintenance window chạy trên tất cả instance cùng lúc, bỏ qua lỗi để hoàn tất nhanh.
+- D. EventBridge rule nhận finding Inspector, kích hoạt SSM Automation runbook chạy `AWS-RunPatchBaseline` qua Run Command với **MaxConcurrency 10%** và **MaxErrors 3%**, thông báo qua SNS.
 
 ### Câu 63
 Công ty chứng khoán phải lưu bản ghi giao dịch dạng WORM trong 7 năm; không ai, kể cả root user, được xóa hay rút ngắn thời gian lưu. Chọn?
@@ -580,12 +580,12 @@ Team đã xây agent bằng framework mã nguồn mở (Strands Agents). Agent c
 - D. SageMaker real-time endpoint.
 
 ### Câu 72
-Công ty muốn chuyển cụm Elasticsearch tự quản lý trên EC2 sang Amazon OpenSearch Service. Một kỹ sư đề xuất dùng AWS DMS với Elasticsearch làm nguồn. Nhận xét và cách làm đúng?
+Pipeline CodePipeline build container image và triển khai lên Amazon EKS ở account Production. Yêu cầu bảo mật mới: (1) image có lỗ hổng mức CRITICAL **không được deploy**; (2) cluster **chỉ chạy image đã đi qua pipeline**, chứng minh được nguồn gốc. Chọn?
 
-- A. DMS hỗ trợ tốt; dùng DMS full load + CDC.
-- B. DMS không hỗ trợ Elasticsearch/OpenSearch làm nguồn; tạo snapshot của cluster lên S3 rồi restore vào OpenSearch Service (hoặc reindex/OpenSearch Ingestion).
-- C. Dùng AWS DataSync copy thư mục dữ liệu.
-- D. Dùng Snowball Edge.
+- A. Bật ECR basic scanning và để đội bảo mật xem kết quả hằng tuần.
+- B. Trong CodeBuild, quét image bằng Amazon Inspector và cho build thất bại khi có CVE CRITICAL; ký image bằng AWS Signer (Notation); cluster dùng admission controller chỉ chấp nhận image có chữ ký hợp lệ.
+- C. Chỉ dùng tag `latest` và bật tag immutability trên ECR.
+- D. Bật GuardDuty EKS Runtime Monitoring để phát hiện container độc hại.
 
 ### Câu 73
 Đội an ninh mạng yêu cầu EC2 trong 30 VPC chỉ được ra Internet tới các domain trong danh sách cho phép (vd `*.corp-partner.com`, repo phần mềm), có IPS, kiểm soát tập trung. Các VPC đã gắn Transit Gateway. Chọn?

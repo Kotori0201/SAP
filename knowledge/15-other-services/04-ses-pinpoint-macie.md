@@ -2,6 +2,8 @@
 
 [⬅ Về mục lục section](README.md)
 
+> ⛔ **Ngoài phạm vi SAP-C03:** **SES** và **Pinpoint** đã bị bỏ khỏi danh sách in-scope. **Macie vẫn cần học.** Giữ lại để tham khảo, ưu tiên thấp; có thể gặp làm phương án nhiễu. Xem [00-sap-c02-vs-c03.md](../00-sap-c02-vs-c03.md).
+
 ## 📖 Định nghĩa
 
 | Thuật ngữ | Định nghĩa |
@@ -15,7 +17,7 @@
 
 ## Nội dung chính
 
-### Amazon SES
+### Amazon SES ⛔
 
 > 📖 **Định nghĩa:** Xem bảng trên.
 
@@ -27,7 +29,7 @@
 - Gửi qua Console, **API hoặc SMTP**
 - Use case: email **transactional, marketing, bulk**
 
-### SES Configuration Sets
+### SES Configuration Sets ⛔
 
 > 📖 **Định nghĩa:** Xem bảng trên.
 
@@ -36,7 +38,7 @@
   - **SNS**: phản hồi **ngay** về bounce và complaint
 - **IP pool management**: dùng IP pool riêng cho từng loại email (vd transactional tách marketing)
 
-### Amazon Pinpoint
+### Amazon Pinpoint ⛔
 
 > 📖 **Định nghĩa:** Xem bảng trên.
 

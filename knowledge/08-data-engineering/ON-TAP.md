@@ -104,7 +104,7 @@
 
 ---
 
-**Câu 8.** Job xử lý gen chạy 6 giờ trong container, cần hàng nghìn job song song, chi phí thấp. Chọn?
+**Câu 8.** ⛔ Job xử lý gen chạy 6 giờ trong container, cần hàng nghìn job song song, chi phí thấp. Chọn?
 
 - A. Lambda
 - B. AWS Batch với Spot
@@ -118,7 +118,7 @@
 
 ---
 
-**Câu 9.** AWS Batch managed compute environment trong private subnet không khởi chạy được job. Nguyên nhân phổ biến?
+**Câu 9.** ⛔ AWS Batch managed compute environment trong private subnet không khởi chạy được job. Nguyên nhân phổ biến?
 
 - A. Thiếu IAM user
 - B. Subnet không truy cập được ECS service (thiếu NAT hoặc VPC endpoint cho ECS)
@@ -132,7 +132,7 @@
 
 ---
 
-**Câu 10.** Job HPC tightly coupled trên Batch cần nhiều node cùng chạy một job. Cấu hình đúng?
+**Câu 10.** ⛔ Job HPC tightly coupled trên Batch cần nhiều node cùng chạy một job. Cấu hình đúng?
 
 - A. Multi-node parallel job trên Spot
 - B. Multi-node parallel job trên On-Demand trong cluster placement group

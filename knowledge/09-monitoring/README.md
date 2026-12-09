@@ -19,9 +19,11 @@
 | 1 | CloudWatch Metrics, Alarms, Dashboards, Synthetics | [01-cloudwatch-metrics-alarms-synthetics.md](01-cloudwatch-metrics-alarms-synthetics.md) |
 | 2 | CloudWatch Logs & Agent | [02-cloudwatch-logs.md](02-cloudwatch-logs.md) |
 | 3 | Amazon EventBridge | [03-eventbridge.md](03-eventbridge.md) |
-| 4 | X-Ray & AWS Health | [04-xray-va-health.md](04-xray-va-health.md) |
+| 4 | X-Ray & AWS Health (Health Dashboard ⛔) | [04-xray-va-health.md](04-xray-va-health.md) |
 | ⭐ | **Tổng kết, so sánh & tip nhớ nhanh** | [TONG-KET.md](TONG-KET.md) |
 | 📝 | **20 câu hỏi ôn tập** | [ON-TAP.md](ON-TAP.md) |
+
+> ⛔ = ngoài phạm vi SAP-C03 (giữ lại để tham khảo, ưu tiên thấp). Xem [00-sap-c02-vs-c03.md](../00-sap-c02-vs-c03.md).
 
 ## Cheat-sheet: Tình huống → Giải pháp
 

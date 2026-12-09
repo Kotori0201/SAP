@@ -23,10 +23,12 @@
 | 4 | S3 – Performance, Storage Class Analysis, Storage Lens | [04-s3-performance-va-analytics.md](04-s3-performance-va-analytics.md) |
 | 5 | FSx (Windows, Lustre, NetApp ONTAP, OpenZFS) | [05-fsx.md](05-fsx.md) |
 | 6 | DataSync | [06-datasync.md](06-datasync.md) |
-| 7 | Data Exchange & Transfer Family | [07-data-exchange-va-transfer-family.md](07-data-exchange-va-transfer-family.md) |
+| 7 | Data Exchange ⛔ & Transfer Family | [07-data-exchange-va-transfer-family.md](07-data-exchange-va-transfer-family.md) |
 | 8 | Kiến trúc lưu trữ & chi phí | [08-kien-truc-va-chi-phi-storage.md](08-kien-truc-va-chi-phi-storage.md) |
 | ⭐ | **Tổng kết, so sánh & tip nhớ nhanh** | [TONG-KET.md](TONG-KET.md) |
 | 📝 | **20 câu hỏi ôn tập** | [ON-TAP.md](ON-TAP.md) |
+
+> ⛔ = ngoài phạm vi SAP-C03 (giữ lại để tham khảo, ưu tiên thấp). Xem [00-sap-c02-vs-c03.md](../00-sap-c02-vs-c03.md).
 
 > Bảo mật S3 (mã hóa, Object Lock, Access Points, MRAP, Object Lambda): [02-security/06-s3-security.md](../02-security/06-s3-security.md)
 

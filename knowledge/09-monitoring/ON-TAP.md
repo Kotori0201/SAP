@@ -244,7 +244,7 @@
 
 ---
 
-**Câu 18.** Ban quản lý muốn biết sự cố AWS ở region nào đang ảnh hưởng tài nguyên của các account trong org. Chọn?
+**Câu 18.** ⛔ Ban quản lý muốn biết sự cố AWS ở region nào đang ảnh hưởng tài nguyên của các account trong org. Chọn?
 
 - A. Service Health Dashboard công khai
 - B. AWS Health Dashboard – organizational view

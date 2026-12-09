@@ -41,7 +41,7 @@
 | API AWS, serverless | API Kafka chuẩn |
 | Retention ≤ 365 ngày | Bao lâu cũng được |
 
-### Batch vs Lambda vs EMR vs Glue
+### Batch vs Lambda vs EMR vs Glue (Batch ⛔)
 
 | | Lambda | Batch | EMR | Glue |
 |---|---|---|---|---|

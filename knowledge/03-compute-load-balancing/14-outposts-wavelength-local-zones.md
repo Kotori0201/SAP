@@ -2,6 +2,8 @@
 
 [⬅ Về mục lục section](README.md)
 
+> ⛔ **Ngoài phạm vi SAP-C03:** **Wavelength** đã bị bỏ khỏi danh sách in-scope. **Outposts** và **Local Zones** (mới thêm) vẫn cần học (task 1.3.5). Giữ lại để tham khảo, ưu tiên thấp; có thể gặp làm phương án nhiễu. Xem [00-sap-c02-vs-c03.md](../00-sap-c02-vs-c03.md).
+
 ## 📖 Định nghĩa
 
 | Thuật ngữ | Định nghĩa |
@@ -33,7 +35,7 @@
 - Storage class **S3 Outposts**; mã hóa mặc định **SSE-S3**
 - Truy cập qua **S3 Access Point** từ VPC; đồng bộ về S3 region bằng **DataSync**
 
-### AWS Wavelength
+### AWS Wavelength ⛔
 
 > 📖 **Định nghĩa:** **CSP (Communication Service Provider)** là nhà cung cấp dịch vụ viễn thông.
 

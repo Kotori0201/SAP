@@ -16,15 +16,15 @@
 
 ## Phân bổ theo domain SAP-C03
 
-| Domain | Số câu |
-|---|---|
-| D1 – Cloud-native architecture design | 16 |
-| D2 – Security, compliance & governance | 19 |
-| D3 – Cost-optimized architecture | 13 |
-| D4 – Resilience, migration & business continuity | 17 |
-| D5 – Operational excellence & automation | 10 |
+| Domain | Trọng số chính thức | Số câu trong đề |
+|---|---|---|
+| D1 – Architecture design and implementation built for the cloud | 25% | 19 |
+| D2 – Security, compliance & governance | 25% | 19 |
+| D3 – Cost-optimized architecture | 15% | 11 |
+| D4 – Resilience, migration & business continuity | 15% | 11 |
+| D5 – Operational excellence & automation | 20% | 15 |
 
-> AWS chưa công bố trọng số domain của C03 (tính đến lúc viết), nên phân bổ trên là ước lượng. Đề có các chủ đề mới của C03: **VPC Lattice, ECS Service Connect, Bedrock (Knowledge Bases, Guardrails, AgentCore), FIS, Resilience Hub, RCP, Lake Formation, multi-account pipeline**.
+> Phân bổ đã cân lại theo trọng số chính thức trong exam guide SAP-C03 (cập nhật 09/12/2026): thay 5 câu (40, 52, 59, 62, 72) bằng câu D5 về policy as code, SLO, gom log nhiều account, remediation an toàn, DevSecOps; xếp lại câu 23, 56, 64 sang D1 theo task 1.3/1.5. Đề có các chủ đề mới của C03: **VPC Lattice, ECS Service Connect, Bedrock (Knowledge Bases, Guardrails, AgentCore), FIS, Resilience Hub, RCP, Lake Formation, multi-account pipeline, CloudFormation Hooks, Application Signals, Inspector + Signer**. Dịch vụ ⛔ ngoài phạm vi chỉ xuất hiện làm phương án nhiễu hoặc thành phần phụ, không câu nào kiểm tra trực tiếp chúng.
 
 ## Cách làm hiệu quả
 

@@ -1,6 +1,8 @@
-# Amazon WorkSpaces, AppStream 2.0 & AWS Device Farm
+# Amazon WorkSpaces, AppStream 2.0 & AWS Device Farm ⛔
 
 [⬅ Về mục lục section](README.md)
+
+> ⛔ **Ngoài phạm vi SAP-C03:** **WorkSpaces, AppStream 2.0** (nhóm End User Computing) và **Device Farm** đã bị bỏ khỏi danh sách in-scope. Giữ lại để tham khảo, ưu tiên thấp; có thể gặp làm phương án nhiễu. Xem [00-sap-c02-vs-c03.md](../00-sap-c02-vs-c03.md).
 
 ## 📖 Định nghĩa
 
@@ -16,7 +18,7 @@
 
 ## Nội dung chính
 
-### Amazon WorkSpaces
+### Amazon WorkSpaces ⛔
 
 > 📖 **Định nghĩa:** Xem bảng trên.
 
@@ -25,7 +27,7 @@
 - Bảo mật, mã hóa, cô lập mạng
 - Tích hợp **Microsoft Active Directory**
 
-### WAM, Windows Updates, Maintenance Windows
+### WAM, Windows Updates, Maintenance Windows ⛔
 
 > 📖 **Định nghĩa:** **AlwaysOn** – WorkSpace luôn chạy; **AutoStop** – tự dừng khi không dùng (tiết kiệm).
 
@@ -36,7 +38,7 @@
   - **AutoStop**: tự khởi động **mỗi tháng một lần** để cài bản cập nhật
   - **Manual**: tự định nghĩa cửa sổ và tự bảo trì
 
-### Cross-Region Redirection
+### Cross-Region Redirection ⛔
 
 > 📖 **Định nghĩa:** Xem bảng trên. **Connection alias** là tên miền (FQDN) dùng chung cho WorkSpaces ở nhiều region.
 
@@ -44,21 +46,21 @@
 - Dữ liệu người dùng lưu bền (vd **WorkDocs**/profile)
 - ⚠️ Region dự phòng dùng **AD Connector** (slide: không dùng được **AWS Managed Microsoft AD multi-region** cho trường hợp này)
 
-### IP Access Control Groups
+### IP Access Control Groups ⛔
 
 > 📖 **Định nghĩa:** Xem bảng trên.
 
 - Danh sách IP/CIDR người dùng được phép kết nối từ đó
 - Người dùng qua **VPN hoặc NAT** → phải cho phép **IP public của VPN/NAT** đó
 
-### AppStream 2.0
+### AppStream 2.0 ⛔
 
 > 📖 **Định nghĩa:** Xem bảng trên.
 
 - **Stream ứng dụng desktop**, giao tới mọi máy tính **không cần provision hạ tầng**
 - Ứng dụng chạy **trong trình duyệt web**
 
-### AppStream 2.0 vs WorkSpaces
+### AppStream 2.0 vs WorkSpaces ⛔
 
 > 📖 **Định nghĩa:** **Application streaming** chỉ stream **một ứng dụng**; **VDI** cung cấp **toàn bộ desktop**.
 
@@ -68,7 +70,7 @@
 | User kết nối VDI, mở ứng dụng native hoặc WAM | **Mọi thiết bị có trình duyệt** |
 | On-demand hoặc always on | **Chọn instance type theo ứng dụng** (CPU, RAM, **GPU**) |
 
-### AWS Device Farm
+### AWS Device Farm ⛔
 
 > 📖 **Định nghĩa:** Xem bảng trên.
 

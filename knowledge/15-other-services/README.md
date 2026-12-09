@@ -17,12 +17,14 @@
 | # | Chủ đề | File |
 |---|---|---|
 | 1 | CI/CD (CodePipeline, CodeBuild…) & EC2 Image Builder (+ 🆕 DevSecOps) | [01-cicd-va-ec2-image-builder.md](01-cicd-va-ec2-image-builder.md) |
-| 2 | WorkSpaces, AppStream 2.0, Device Farm | [02-workspaces-appstream-device-farm.md](02-workspaces-appstream-device-farm.md) |
-| 3 | Kinesis Video Streams & IoT Core | [03-kinesis-video-va-iot-core.md](03-kinesis-video-va-iot-core.md) |
-| 4 | SES, Pinpoint, Macie | [04-ses-pinpoint-macie.md](04-ses-pinpoint-macie.md) |
+| 2 | ⛔ WorkSpaces, AppStream 2.0, Device Farm | [02-workspaces-appstream-device-farm.md](02-workspaces-appstream-device-farm.md) |
+| 3 | ⛔ Kinesis Video Streams & IoT Core | [03-kinesis-video-va-iot-core.md](03-kinesis-video-va-iot-core.md) |
+| 4 | SES ⛔, Pinpoint ⛔, Macie | [04-ses-pinpoint-macie.md](04-ses-pinpoint-macie.md) |
 | 5 | **Chiến lược làm bài SAP-C03** | [05-chien-luoc-lam-bai-sap.md](05-chien-luoc-lam-bai-sap.md) |
 | ⭐ | **Tổng kết, so sánh & tip nhớ nhanh** | [TONG-KET.md](TONG-KET.md) |
 | 📝 | **20 câu hỏi ôn tập** | [ON-TAP.md](ON-TAP.md) |
+
+> ⛔ = ngoài phạm vi SAP-C03 (giữ lại để tham khảo, ưu tiên thấp). Xem [00-sap-c02-vs-c03.md](../00-sap-c02-vs-c03.md).
 
 ## Cheat-sheet: Tình huống → Giải pháp
 

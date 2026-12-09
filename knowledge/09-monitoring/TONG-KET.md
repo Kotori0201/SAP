@@ -41,7 +41,7 @@
 |---|---|
 | Chạy một lần | Duy trì trạng thái mong muốn liên tục |
 
-### Health Dashboard vs Service Health Dashboard
+### Health Dashboard vs Service Health Dashboard ⛔
 
 | AWS Health Dashboard | Service Health Dashboard |
 |---|---|

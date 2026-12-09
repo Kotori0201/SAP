@@ -20,21 +20,21 @@
 
 ## 2. So sánh quan trọng
 
-### WorkSpaces vs AppStream 2.0
+### WorkSpaces vs AppStream 2.0 ⛔
 
 | WorkSpaces | AppStream 2.0 |
 |---|---|
 | Cả desktop (VDI) | Một ứng dụng qua trình duyệt |
 | Always on / AutoStop | Instance type theo ứng dụng |
 
-### SNS vs SES vs Pinpoint
+### SNS vs SES vs Pinpoint (SES, Pinpoint ⛔)
 
 | SNS | SES | Pinpoint |
 |---|---|---|
 | Pub/sub đa giao thức | Email quy mô lớn | Marketing đa kênh có phân khúc, chiến dịch |
 | Tự quản lý từng message | Tự quản lý từng email | Template, lịch, segment |
 
-### Kinesis Data Streams vs Kinesis Video Streams
+### Kinesis Data Streams vs Kinesis Video Streams (KVS ⛔)
 
 | Data Streams | Video Streams |
 |---|---|

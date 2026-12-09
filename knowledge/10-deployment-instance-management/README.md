@@ -18,10 +18,12 @@
 |---|---|---|
 | 1 | Elastic Beanstalk | [01-elastic-beanstalk.md](01-elastic-beanstalk.md) |
 | 2 | CodeDeploy | [02-codedeploy.md](02-codedeploy.md) |
-| 3 | CloudFormation, SAM, CDK, Service Catalog | [03-cloudformation-sam-cdk-service-catalog.md](03-cloudformation-sam-cdk-service-catalog.md) |
+| 3 | CloudFormation, SAM, CDK, Service Catalog ⛔ | [03-cloudformation-sam-cdk-service-catalog.md](03-cloudformation-sam-cdk-service-catalog.md) |
 | 4 | Systems Manager & Cloud Map | [04-systems-manager-va-cloud-map.md](04-systems-manager-va-cloud-map.md) |
 | ⭐ | **Tổng kết, so sánh & tip nhớ nhanh** | [TONG-KET.md](TONG-KET.md) |
 | 📝 | **20 câu hỏi ôn tập** | [ON-TAP.md](ON-TAP.md) |
+
+> ⛔ = ngoài phạm vi SAP-C03 (giữ lại để tham khảo, ưu tiên thấp). Xem [00-sap-c02-vs-c03.md](../00-sap-c02-vs-c03.md).
 
 ## Cheat-sheet: Tình huống → Giải pháp
 

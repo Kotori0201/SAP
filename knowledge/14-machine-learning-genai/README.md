@@ -18,10 +18,12 @@
 | # | Chủ đề | File |
 |---|---|---|
 | 1 | 🆕 Amazon Bedrock & GenAI (RAG, Guardrails, Agents, AgentCore) | [01-amazon-bedrock.md](01-amazon-bedrock.md) |
-| 2 | AI Services (Rekognition, Transcribe, Polly, Translate, Lex, Connect, Comprehend, Textract, Kendra, Personalize) | [02-ai-services.md](02-ai-services.md) |
+| 2 | ⛔ AI Services (Rekognition, Transcribe, Polly, Translate, Lex, Connect, Comprehend, Textract, Kendra, Personalize) | [02-ai-services.md](02-ai-services.md) |
 | 3 | SageMaker AI & 🆕 Amazon Q | [03-sagemaker-va-amazon-q.md](03-sagemaker-va-amazon-q.md) |
 | ⭐ | **Tổng kết, so sánh & tip nhớ nhanh** | [TONG-KET.md](TONG-KET.md) |
 | 📝 | **20 câu hỏi ôn tập** | [ON-TAP.md](ON-TAP.md) |
+
+> ⛔ = ngoài phạm vi SAP-C03 (giữ lại để tham khảo, ưu tiên thấp). Xem [00-sap-c02-vs-c03.md](../00-sap-c02-vs-c03.md).
 
 ## Cheat-sheet: Tình huống → Giải pháp
 

@@ -96,7 +96,7 @@
 |---|---|---|
 | Client toàn cầu (qua CloudFront) | Client cùng region | Chỉ từ VPC (interface endpoint) |
 
-### Outposts vs Local Zones vs Wavelength
+### Outposts vs Local Zones vs Wavelength (Wavelength ⛔)
 
 | Outposts | Local Zones | Wavelength |
 |---|---|---|

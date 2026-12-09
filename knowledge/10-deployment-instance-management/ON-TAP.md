@@ -188,7 +188,7 @@
 
 ---
 
-**Câu 14.** Nhân viên phòng nghiên cứu cần tự tạo môi trường EC2 + RDS đã được IT phê duyệt, gắn tag đúng, không cấp quyền IAM rộng. Chọn?
+**Câu 14.** ⛔ Nhân viên phòng nghiên cứu cần tự tạo môi trường EC2 + RDS đã được IT phê duyệt, gắn tag đúng, không cấp quyền IAM rộng. Chọn?
 
 - A. Cấp PowerUserAccess
 - B. AWS Service Catalog portfolio với launch constraint

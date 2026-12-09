@@ -6,6 +6,9 @@ Mỗi section của khóa Stephane Maarek là **một thư mục riêng**. Trong
 - `TONG-KET.md` – ⭐ **bảng tổng hợp kiến thức, bảng so sánh và tip nhớ nhanh** của section
 - `ON-TAP.md` – 📝 **20 câu hỏi tình huống** kiểu SAP, có đáp án và giải thích (bấm để mở)
 - Phần **🆕** là nội dung bổ sung ngoài slide (cập nhật AWS / chủ đề mới SAP-C03)
+- Phần **⛔** là **ngoài phạm vi SAP-C03** theo exam guide chính thức – giữ lại để tham khảo, ưu tiên thấp
+
+> 🔄 **Đọc trước:** [00-sap-c02-vs-c03.md](00-sap-c02-vs-c03.md) – so sánh C02/C03: trọng số **25-25-15-15-20**, task statement, dịch vụ thêm/bớt, và section nào ôn cho task nào.
 
 | # | Section | Thư mục | Tuần | Trạng thái |
 |---|---|---|---|---|
@@ -23,5 +26,6 @@ Mỗi section của khóa Stephane Maarek là **một thư mục riêng**. Trong
 | 12 | Migration & Disaster Recovery | [12-migration-dr/](12-migration-dr/) | 5 | ✅ |
 | 13 | VPC & Networking | [13-vpc/](13-vpc/) | 2 | ✅ |
 | 14 | Machine Learning & GenAI (🆕 Bedrock, AgentCore) | [14-machine-learning-genai/](14-machine-learning-genai/) | 6 | ✅ |
-| 15 | Other Services & Chiến lược làm bài | [15-other-services/](15-other-services/) | 7 | ✅ |
+| 15 | Other Services & Chiến lược làm bài (phần lớn ⛔) | [15-other-services/](15-other-services/) | 7 | ✅ |
+| 16 | 🆕 **Bổ sung SAP-C03** (multi-tenant, Roles Anywhere, Verified Access/Permissions, Security Lake, Cloud WAN, IPv6, MemoryDB, Clean Rooms, Database SP, snapshot lock, CFN Hooks, Application Signals, RUM…) | [16-c03-bo-sung/](16-c03-bo-sung/) | 3–7 (thứ 7) | ✅ |
 | 🎯 | **Mock Exam 75 câu (như thi thật)** | [../mock-exam/](../mock-exam/) | 7–9 | ✅ |

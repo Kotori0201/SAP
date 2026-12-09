@@ -202,7 +202,7 @@
 
 ---
 
-**Câu 15.** Mạng xã hội cần tự động phát hiện ảnh không phù hợp; ảnh có độ tin cậy thấp phải được người kiểm duyệt. Chọn?
+**Câu 15.** ⛔ Mạng xã hội cần tự động phát hiện ảnh không phù hợp; ảnh có độ tin cậy thấp phải được người kiểm duyệt. Chọn?
 
 - A. Comprehend
 - B. Rekognition content moderation + Amazon A2I
@@ -216,7 +216,7 @@
 
 ---
 
-**Câu 16.** Call center muốn chép lời cuộc gọi, tự che số thẻ tín dụng, rồi phân tích cảm xúc khách hàng. Chọn?
+**Câu 16.** ⛔ Call center muốn chép lời cuộc gọi, tự che số thẻ tín dụng, rồi phân tích cảm xúc khách hàng. Chọn?
 
 - A. Polly + Translate
 - B. Transcribe (PII redaction) + Comprehend (sentiment)
@@ -230,7 +230,7 @@
 
 ---
 
-**Câu 17.** Ngân hàng cần trích dữ liệu từ đơn vay scan (form, bảng, chữ viết tay) thành JSON. Chọn?
+**Câu 17.** ⛔ Ngân hàng cần trích dữ liệu từ đơn vay scan (form, bảng, chữ viết tay) thành JSON. Chọn?
 
 - A. Rekognition
 - B. Textract
@@ -244,7 +244,7 @@
 
 ---
 
-**Câu 18.** Bệnh viện cần phát hiện thông tin sức khỏe được bảo vệ (PHI) trong ghi chú của bác sĩ. Chọn?
+**Câu 18.** ⛔ Bệnh viện cần phát hiện thông tin sức khỏe được bảo vệ (PHI) trong ghi chú của bác sĩ. Chọn?
 
 - A. Comprehend Medical (DetectPHI)
 - B. Macie
@@ -258,7 +258,7 @@
 
 ---
 
-**Câu 19.** Công ty muốn tổng đài trên cloud, khách gọi điện đặt lịch hẹn bằng giọng nói, bot hiểu ý định và ghi vào CRM. Chọn?
+**Câu 19.** ⛔ Công ty muốn tổng đài trên cloud, khách gọi điện đặt lịch hẹn bằng giọng nói, bot hiểu ý định và ghi vào CRM. Chọn?
 
 - A. Polly + SNS
 - B. Amazon Connect + Lex + Lambda

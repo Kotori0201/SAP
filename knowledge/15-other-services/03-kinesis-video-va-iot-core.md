@@ -1,6 +1,8 @@
-# Kinesis Video Streams & AWS IoT Core
+# Kinesis Video Streams & AWS IoT Core ⛔
 
 [⬅ Về mục lục section](README.md)
+
+> ⛔ **Ngoài phạm vi SAP-C03:** **Kinesis Video Streams** (nhóm Media) và **toàn bộ dịch vụ IoT** đã bị bỏ khỏi danh sách in-scope. Giữ lại để tham khảo, ưu tiên thấp; có thể gặp làm phương án nhiễu. Xem [00-sap-c02-vs-c03.md](../00-sap-c02-vs-c03.md).
 
 ## 📖 Định nghĩa
 
@@ -16,7 +18,7 @@
 
 ## Nội dung chính
 
-### Kinesis Video Streams
+### Kinesis Video Streams ⛔
 
 > 📖 **Định nghĩa:** Xem bảng trên.
 
@@ -27,13 +29,13 @@
 - **Consumer**: EC2 phân tích real-time hoặc batch, **KVS Parser Library**
 - Tích hợp **Rekognition** để nhận diện khuôn mặt
 
-### Video Streaming & Rekognition
+### Video Streaming & Rekognition ⛔
 
 > 📖 **Định nghĩa:** **Face collection** là tập khuôn mặt đã biết dùng để so khớp.
 
 - Producer → **KVS** → **Rekognition Video** (so với **face collection**) → **metadata stream** → **Kinesis Data Streams** → consumer (EC2/KCL, Firehose, Flink)
 
-### AWS IoT Core
+### AWS IoT Core ⛔
 
 > 📖 **Định nghĩa:** Xem bảng trên.
 
@@ -42,7 +44,7 @@
 - Tích hợp nhiều dịch vụ (Lambda, S3, SageMaker…)
 - Xây ứng dụng IoT **thu thập, xử lý, phân tích, hành động** trên dữ liệu
 
-### IoT Rules – Integrations
+### IoT Rules – Integrations ⛔
 
 > 📖 **Định nghĩa:** Xem *IoT Rules* ở bảng trên.
 

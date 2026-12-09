@@ -2,6 +2,8 @@
 
 [⬅ Về mục lục section](README.md)
 
+> ⛔ **Ngoài phạm vi SAP-C03:** **AWS Health Dashboard** đã bị bỏ khỏi danh sách in-scope. **X-Ray vẫn cần học** (task 5.3). Giữ lại để tham khảo, ưu tiên thấp; có thể gặp làm phương án nhiễu. Xem [00-sap-c02-vs-c03.md](../00-sap-c02-vs-c03.md).
+
 ## 📖 Định nghĩa
 
 | Thuật ngữ | Định nghĩa |
@@ -29,7 +31,7 @@
 - Agent/dịch vụ cần **quyền IAM** ghi vào X-Ray
 - 🆕 Hướng mới: instrument bằng **OpenTelemetry (ADOT)**; CloudWatch **Application Signals** dùng trace để tính SLO
 
-### AWS Health Dashboard
+### AWS Health Dashboard ⛔
 
 > 📖 **Định nghĩa:** Xem bảng trên.
 
@@ -40,7 +42,7 @@
 - Truy cập bằng **AWS Health API**
 - **Gom nhiều account** trong Organization (organizational view)
 
-### Health Event Notifications
+### Health Event Notifications ⛔
 
 > 📖 **Định nghĩa:** **Service Health Dashboard** là trang trạng thái **công khai** của mọi dịch vụ AWS (khác với sự kiện riêng của account bạn).
 

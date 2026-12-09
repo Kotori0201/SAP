@@ -2,6 +2,8 @@
 
 [⬅ Về mục lục section](README.md)
 
+> ⛔ **Ngoài phạm vi SAP-C03:** **Service Catalog** đã bị bỏ khỏi danh sách in-scope. CloudFormation, SAM, CDK vẫn rất quan trọng (D5). Giữ lại để tham khảo, ưu tiên thấp; có thể gặp làm phương án nhiễu. Xem [00-sap-c02-vs-c03.md](../00-sap-c02-vs-c03.md).
+
 ## 📖 Định nghĩa
 
 | Thuật ngữ | Định nghĩa |
@@ -99,7 +101,7 @@ Use case:
 - Deploy **hạ tầng và code ứng dụng cùng lúc**
 - Rất hợp cho **Lambda** và **container ECS/EKS**
 
-### Service Catalog
+### Service Catalog ⛔
 
 > 📖 **Định nghĩa:** **Product** là một CloudFormation template; **Portfolio** là tập product; **Constraint/Control** là quyền IAM truy cập portfolio.
 

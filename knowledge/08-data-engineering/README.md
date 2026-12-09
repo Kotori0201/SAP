@@ -20,7 +20,7 @@
 |---|---|---|
 | 1 | Kinesis Data Streams, Data Firehose, Managed Flink | [01-kinesis-firehose-flink.md](01-kinesis-firehose-flink.md) |
 | 2 | Amazon MSK | [02-msk.md](02-msk.md) |
-| 3 | AWS Batch | [03-aws-batch.md](03-aws-batch.md) |
+| 3 | ⛔ AWS Batch | [03-aws-batch.md](03-aws-batch.md) |
 | 4 | Amazon EMR | [04-emr.md](04-emr.md) |
 | 5 | Glue, Data Catalog & 🆕 Lakehouse (Lake Formation, Iceberg) | [05-glue-va-lakehouse.md](05-glue-va-lakehouse.md) |
 | 6 | Amazon Redshift | [06-redshift.md](06-redshift.md) |
@@ -29,6 +29,8 @@
 | 9 | Kiến trúc pipeline & so sánh | [09-kien-truc-pipeline-va-so-sanh.md](09-kien-truc-pipeline-va-so-sanh.md) |
 | ⭐ | **Tổng kết, so sánh & tip nhớ nhanh** | [TONG-KET.md](TONG-KET.md) |
 | 📝 | **20 câu hỏi ôn tập** | [ON-TAP.md](ON-TAP.md) |
+
+> ⛔ = ngoài phạm vi SAP-C03 (giữ lại để tham khảo, ưu tiên thấp). Xem [00-sap-c02-vs-c03.md](../00-sap-c02-vs-c03.md).
 
 ## Cheat-sheet: Tình huống → Giải pháp
 

@@ -3,13 +3,15 @@
 > **Thời gian học:** Thứ 2–6: 1h/ngày · Thứ 7 & Chủ nhật: 2h/ngày → **9h/tuần, ~80h tổng**
 > **Không bao gồm thời gian thi thử** — xem lịch riêng ở [`02-lich-thi-thu.md`](02-lich-thi-thu.md).
 > **Thời gian:** 23/11/2026 → 22/01/2027 · **Ngày thi dự kiến:** ~23/01/2027 (trước Tết Nguyên Đán 06/02/2027)
+> **Trọng số SAP-C03 (chính thức):** D1 Kiến trúc 25% · D2 Bảo mật 25% · D3 Chi phí 15% · D4 Resilience/Migration 15% · D5 Vận hành 20% — xem [`knowledge/00-sap-c02-vs-c03.md`](knowledge/00-sap-c02-vs-c03.md)
+> **Ưu tiên:** bài có nhãn **⛔** (WorkSpaces, IoT, SES, Pinpoint, Service Catalog, Batch, AI riêng lẻ…) đã ra khỏi phạm vi C03 → xem nhanh 1.5–2x hoặc bỏ qua; dồn giờ cho [`knowledge/16-c03-bo-sung/`](knowledge/16-c03-bo-sung/).
 
 ## Nguồn học chính
 
 | Nguồn | Dùng cho |
 |---|---|
 | Udemy – *Ultimate AWS Certified Solutions Architect Professional* (Stephane Maarek) | Kiến thức cốt lõi (khóa viết cho SAP-C02, slide-based, không hands-on) |
-| [Exam guide SAP-C03](https://aws.amazon.com/certification/certified-solutions-architect-professional/) | Danh sách task & dịch vụ in-scope — đối chiếu mỗi tuần |
+| [Exam guide SAP-C03](https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03.html) | Danh sách task & dịch vụ in-scope — đối chiếu mỗi tuần |
 | AWS Docs / FAQ / Skill Builder | Các chủ đề **mới của C03** mà khóa Stephane chưa có |
 | AWS Free Tier / sandbox | Lab nhỏ cuối tuần |
 
@@ -58,27 +60,27 @@
 - [ ] T4 – S3 nâng cao, EBS/EFS/FSx, Storage Gateway
 - [ ] T5 – CloudFront, Global Accelerator, ElastiCache
 - [ ] T6 – RDS, Aurora (Global Database), DynamoDB (Global Tables, DAX)
-- [ ] T7 – 🆕 **KMS post-quantum (ML-DSA, ML-KEM)**, **Lake Formation + Apache Iceberg**, **Clean Rooms**
-- [ ] CN – Ôn tập: bảng so sánh các lựa chọn database theo use case
+- [ ] T7 – 🆕 **KMS post-quantum (ML-DSA, ML-KEM)**, **Lake Formation + Apache Iceberg**, **Clean Rooms**, **MemoryDB**, **Data Transfer Terminal** (`16/05`)
+- [ ] CN – Ôn tập: bảng so sánh các lựa chọn database theo use case + 🆕 đọc `16/02` (Roles Anywhere, Pod Identity, Verified Access/Permissions)
 
 ## Tuần 4 (14/12 – 20/12) · Integration, Data, Monitoring, Deployment
 
 - [ ] T2 – SQS, SNS, EventBridge, Amazon MQ
 - [ ] T3 – Step Functions, Kinesis, MSK, Firehose
 - [ ] T4 – Glue, Athena, Redshift, EMR, QuickSight, OpenSearch
-- [ ] T5 – CloudWatch, X-Ray, CloudTrail, Health
+- [ ] T5 – CloudWatch, X-Ray, CloudTrail (Health Dashboard ⛔ xem nhanh)
 - [ ] T6 – CloudFormation (StackSets), Elastic Beanstalk, CodePipeline, Systems Manager
-- [ ] T7 – 🆕 **Step Functions durable workflows**, **serverless data pipelines**, **kiến trúc SaaS multi-tenant**
-- [ ] CN – Ôn tập: sơ đồ event-driven architecture
+- [ ] T7 – 🆕 **Step Functions / Lambda durable functions**, **serverless data pipelines**, **kiến trúc SaaS multi-tenant** (`16/01`), **Cloud WAN, IPv6/dual-stack, Origin Shield** (`16/04`)
+- [ ] CN – Ôn tập: sơ đồ event-driven architecture + 🆕 đọc `16/03` (Security Lake, Artifact, data residency, threat modeling)
 
 ## Tuần 5 (21/12 – 27/12) · Cost, Migration, DR — Hoàn thành khóa 🎯
 
-- [ ] T2 – Cost Explorer, Budgets, CUR, Savings Plans/RI, Compute Optimizer, Trusted Advisor
+- [ ] T2 – Cost Explorer, Budgets, CUR, Savings Plans/RI, Compute Optimizer, Trusted Advisor + 🆕 **Database Savings Plans, Cost Categories, split cost allocation** (`16/06`)
 - [ ] T3 – Migration: 7R, Migration Hub, Application Discovery Service, MGN
 - [ ] T4 – DMS, SCT, DataSync, Transfer Family, Snow Family
 - [ ] T5 – Disaster Recovery: Backup & Restore, Pilot Light, Warm Standby, Multi-site; AWS Backup, Elastic Disaster Recovery
 - [ ] T6 – Các bài còn lại của khóa + exam tips của Stephane
-- [ ] T7 – 🆕 **Fault Injection Service**, **Resilience Hub**, **Application Recovery Controller**, **SSM runbooks**
+- [ ] T7 – 🆕 **Fault Injection Service**, **Resilience Hub**, **Application Recovery Controller**, **SSM runbooks**, **EBS snapshot lock, Vault Lock, DR container, AWS Transform** (`16/07`)
 - [ ] CN – Ôn tập: bảng DR (RPO/RTO/chi phí) + checklist migration
 
 ## Tuần 6 (28/12 – 03/01) · GenAI & Agentic AI (mới hoàn toàn trong C03)
@@ -87,7 +89,7 @@
 - [ ] T3 – Bedrock Knowledge Bases & kiến trúc **RAG** (vector store: OpenSearch Serverless, Aurora pgvector…)
 - [ ] T4 – **Bedrock Guardrails**, bảo mật & quyền riêng tư dữ liệu cho GenAI
 - [ ] T5 – **Bedrock Agents / AgentCore**, human-in-the-loop workflows
-- [ ] T6 – Giám sát AI/ML, chi phí GenAI, SageMaker ở mức kiến trúc
+- [ ] T6 – Giám sát AI/ML, chi phí GenAI (**service tier, batch, prompt caching** – `16/06`), SageMaker ở mức kiến trúc
 - [ ] T7 – Lab: dựng 1 Knowledge Base RAG đơn giản trên Bedrock
 - [ ] CN – Ôn tập: sơ đồ kiến trúc RAG + agent trong môi trường enterprise
 
@@ -96,8 +98,8 @@
 - [ ] T2 – Pipeline triển khai **đa tài khoản** (CodePipeline cross-account, StackSets)
 - [ ] T3 – **Pipeline vulnerability scanning**, bảo mật container image (ECR scanning, Inspector)
 - [ ] T4 – Blue/green, canary, rollback (CodeDeploy, Lambda alias, ECS)
-- [ ] T5 – Observability tập trung đa tài khoản (CloudWatch cross-account, OAM)
-- [ ] T6 – Quản trị & tuân thủ: Config conformance packs, Audit Manager, Control Tower controls
+- [ ] T5 – Observability tập trung đa tài khoản (CloudWatch cross-account, OAM) + 🆕 **ADOT, Application Signals (SLO), RUM, Synthetics** (`16/08`)
+- [ ] T6 – Quản trị & tuân thủ: Config conformance packs, Audit Manager, Control Tower controls + 🆕 **CloudFormation Hooks, CDK Aspects, remediation an toàn** (`16/08`)
 - [ ] T7 – Lab: FIS experiment đơn giản **hoặc** VPC Lattice service network
 - [ ] CN – Đọc whitepaper: *AWS Well-Architected Framework* (tập trung 6 trụ cột)
 
@@ -109,7 +111,7 @@
 - [ ] T5 – Domain yếu nhất #3
 - [ ] T6 – Đọc lại file "lỗi sai" (`notes/mistakes.md`)
 - [ ] T7 – Whitepaper: *Disaster Recovery of Workloads on AWS* + *Organizing Your AWS Environment Using Multiple Accounts*
-- [ ] CN – Đối chiếu lại exam guide C03: mọi task đã "biết rõ" chưa?
+- [ ] CN – Đối chiếu lại exam guide C03 theo bảng task trong `knowledge/00-sap-c02-vs-c03.md`: mọi task đã "biết rõ" chưa?
 
 ## Tuần 9 (18/01 – 22/01) · Tổng ôn
 

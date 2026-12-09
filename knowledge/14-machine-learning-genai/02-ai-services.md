@@ -1,6 +1,8 @@
-# AWS AI Services (Rekognition, Transcribe, Polly, Translate, Lex, Connect, Comprehend, Textract, Kendra, Personalize)
+# AWS AI Services (Rekognition, Transcribe, Polly, Translate, Lex, Connect, Comprehend, Textract, Kendra, Personalize) ⛔
 
 [⬅ Về mục lục section](README.md)
+
+> ⛔ **Ngoài phạm vi SAP-C03:** Các dịch vụ AI riêng lẻ (**Rekognition, Transcribe, Polly, Translate, Lex, Comprehend, Textract, Kendra, Personalize**) đã bị bỏ khỏi danh sách in-scope; C03 chỉ liệt kê **Amazon Bedrock** và **SageMaker AI** làm mục cha. **Comprehend Medical** bị đưa vào out-of-scope. Giữ lại để tham khảo, ưu tiên thấp; có thể gặp làm phương án nhiễu. Xem [00-sap-c02-vs-c03.md](../00-sap-c02-vs-c03.md).
 
 ## 📖 Định nghĩa
 
@@ -23,7 +25,7 @@
 
 ## Nội dung chính
 
-### Amazon Rekognition
+### Amazon Rekognition ⛔
 
 > 📖 **Định nghĩa:** Xem bảng trên.
 
@@ -32,7 +34,7 @@
 - Use case: labeling, **content moderation**, text detection, face analysis (độ tuổi, cảm xúc…), face search, celebrity, **pathing** (phân tích trận đấu)
 - **Content moderation**: phát hiện nội dung không phù hợp; đặt **Minimum Confidence Threshold**; đẩy nội dung nhạy cảm sang **A2I** để người duyệt; hỗ trợ tuân thủ
 
-### Amazon Transcribe
+### Amazon Transcribe ⛔
 
 > 📖 **Định nghĩa:** **ASR** là *Automatic Speech Recognition* – nhận dạng giọng nói tự động.
 
@@ -41,7 +43,7 @@
 - **Automatic Language Identification** cho audio đa ngôn ngữ
 - Use case: chép lời **cuộc gọi chăm sóc khách hàng**, **phụ đề tự động**, metadata cho kho media tìm kiếm được
 
-### Amazon Polly
+### Amazon Polly ⛔
 
 > 📖 **Định nghĩa:** Xem *SSML / Lexicon* ở bảng trên.
 
@@ -49,13 +51,13 @@
 - **Pronunciation lexicons**: từ cách điệu (`St3ph4ne` → "Stephane"), viết tắt (`AWS` → "Amazon Web Services"); dùng trong `SynthesizeSpeech`
 - **SSML**: nhấn mạnh từ, phát âm theo ngữ âm, tiếng thở, thì thầm, giọng **Newscaster**
 
-### Amazon Translate
+### Amazon Translate ⛔
 
 > 📖 **Định nghĩa:** **Localization** là bản địa hóa nội dung cho người dùng ở ngôn ngữ/vùng khác.
 
 - Dịch tự nhiên, chính xác; **bản địa hóa** website, ứng dụng; dịch khối lượng lớn
 
-### Amazon Lex & Connect
+### Amazon Lex & Connect ⛔
 
 > 📖 **Định nghĩa:** **Intent** là ý định người dùng mà bot nhận ra (vd "đặt lịch hẹn").
 
@@ -63,7 +65,7 @@
 - **Connect**: nhận cuộc gọi, **contact flow**, contact center ảo; tích hợp CRM/AWS; **không trả trước**, rẻ hơn ~80% giải pháp truyền thống
 - Luồng: cuộc gọi → **Connect** → stream → **Lex** (nhận intent) → **Lambda** → CRM (đặt lịch)
 
-### Amazon Comprehend & Comprehend Medical
+### Amazon Comprehend & Comprehend Medical ⛔
 
 > 📖 **Định nghĩa:** **NLP** là *Natural Language Processing* – xử lý ngôn ngữ tự nhiên.
 
@@ -71,7 +73,7 @@
   - Use case: phân tích email khách hàng tìm nguyên nhân trải nghiệm tốt/xấu; nhóm bài viết theo chủ đề
 - **Comprehend Medical**: ghi chú bác sĩ, tóm tắt xuất viện, kết quả xét nghiệm; phát hiện **PHI** (`DetectPHI`); kết hợp S3, Firehose, Transcribe
 
-### Amazon Textract
+### Amazon Textract ⛔
 
 > 📖 **Định nghĩa:** **OCR** là nhận dạng ký tự quang học; Textract mạnh hơn OCR thường vì hiểu **form và bảng**.
 
@@ -79,7 +81,7 @@
 - Trích **form và bảng**; đọc PDF, ảnh…
 - Use case: tài chính (hóa đơn, báo cáo), y tế (hồ sơ, bảo hiểm), khu vực công (tờ khai thuế, **CMND, hộ chiếu**)
 
-### Amazon Kendra
+### Amazon Kendra ⛔
 
 > 📖 **Định nghĩa:** **Incremental learning** là hệ thống học từ phản hồi/tương tác của người dùng để cải thiện kết quả.
 
@@ -89,7 +91,7 @@
 - **Học từ tương tác**; tinh chỉnh kết quả thủ công (độ quan trọng, độ mới…)
 - 🆕 Có thể làm **retriever cho RAG** (GenAI Index)
 
-### Amazon Personalize
+### Amazon Personalize ⛔
 
 > 📖 **Định nghĩa:** **Recommendation engine** là hệ thống gợi ý sản phẩm/nội dung phù hợp cho từng người.
 

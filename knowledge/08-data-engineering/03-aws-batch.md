@@ -1,6 +1,8 @@
-# AWS Batch
+# AWS Batch ⛔
 
 [⬅ Về mục lục section](README.md)
+
+> ⛔ **Ngoài phạm vi SAP-C03:** **AWS Batch** đã bị bỏ khỏi danh sách in-scope. Giữ lại để tham khảo, ưu tiên thấp; có thể gặp làm phương án nhiễu. Xem [00-sap-c02-vs-c03.md](../00-sap-c02-vs-c03.md).
 
 ## 📖 Định nghĩa
 
@@ -15,7 +17,7 @@
 
 ## Nội dung chính
 
-### Tổng quan
+### Tổng quan ⛔
 
 > 📖 **Định nghĩa:** Xem bảng trên.
 
@@ -28,7 +30,7 @@
 - Ví dụ: xử lý ảnh hàng loạt, **hàng nghìn job song song**
 - **Lập lịch** bằng **EventBridge**; **điều phối** bằng **Step Functions**
 
-### Solution Architecture
+### Solution Architecture ⛔
 
 > 📖 **Định nghĩa:** **Event-driven batch** là batch job được kích hoạt bởi sự kiện (vd file mới trong S3).
 
@@ -36,7 +38,7 @@
 - Batch chạy trên **ECS** (EC2 / Spot Fleet / Fargate), **kéo image từ ECR**
 - Job lấy file từ S3 → xử lý → ghi file kết quả vào **S3**, metadata vào **DynamoDB**
 
-### Batch vs Lambda
+### Batch vs Lambda ⛔
 
 > 📖 **Định nghĩa:** **Runtime** là môi trường thực thi ngôn ngữ.
 
@@ -47,7 +49,7 @@
 | Disk tạm giới hạn | Dùng **EBS / instance store** |
 | Serverless | Dựa trên **EC2** (AWS quản lý được) hoặc **Fargate** |
 
-### Compute Environments
+### Compute Environments ⛔
 
 > 📖 **Định nghĩa:** **Managed CE** là môi trường Batch tự quản lý capacity; **Unmanaged CE** là bạn tự quản lý tài nguyên.
 
@@ -59,7 +61,7 @@
   - Đặt **min & max vCPU**; Batch tự tăng/giảm theo số job trong **job queue**
 - **Unmanaged** (EC2, ECS, EKS): bạn kiểm soát cấp phát và scale
 
-### Multi Node Mode
+### Multi Node Mode ⛔
 
 > 📖 **Định nghĩa:** Xem *Multi-node parallel job* ở bảng trên.
 
