@@ -12,20 +12,20 @@ Mỗi section của khóa Stephane Maarek là **một thư mục riêng**. Trong
 
 | # | Section | Thư mục | Tuần | Trạng thái |
 |---|---|---|---|---|
-| 01 | Identity & Federation | [01-identity-federation/](01-identity-federation/) | 1 | ✅ |
-| 02 | Security | [02-security/](02-security/) | 2 | ✅ |
-| 03 | Compute & Load Balancing | [03-compute-load-balancing/](03-compute-load-balancing/) | 3 | ✅ |
-| 04 | Storage | [04-storage/](04-storage/) | 3 | ✅ |
-| 05 | Caching | [05-caching/](05-caching/) | 3 | ✅ |
+| 01 | Identity & Federation | [01-identity-federation/](01-identity-federation/) | ✔️ đã học | ✅ |
+| 02 | Security | [02-security/](02-security/) | 1 | ✅ |
+| 03 | Compute & Load Balancing | [03-compute-load-balancing/](03-compute-load-balancing/) | 1–2 | ✅ |
+| 04 | Storage | [04-storage/](04-storage/) | 2 | ✅ |
+| 05 | Caching | [05-caching/](05-caching/) | 2 | ✅ |
 | 06 | Databases | [06-databases/](06-databases/) | 3 | ✅ |
-| 07 | Service Communication | [07-service-communication/](07-service-communication/) | 4 | ✅ |
-| 08 | Data Engineering | [08-data-engineering/](08-data-engineering/) | 4 | ✅ |
+| 07 | Service Communication | [07-service-communication/](07-service-communication/) | 3 | ✅ |
+| 08 | Data Engineering | [08-data-engineering/](08-data-engineering/) | 3 | ✅ |
 | 09 | Monitoring | [09-monitoring/](09-monitoring/) | 4 | ✅ |
 | 10 | Deployment & Instance Management | [10-deployment-instance-management/](10-deployment-instance-management/) | 4 | ✅ |
-| 11 | Cost Control | [11-cost-control/](11-cost-control/) | 5 | ✅ |
-| 12 | Migration & Disaster Recovery | [12-migration-dr/](12-migration-dr/) | 5 | ✅ |
-| 13 | VPC & Networking | [13-vpc/](13-vpc/) | 2 | ✅ |
-| 14 | Machine Learning & GenAI (🆕 Bedrock, AgentCore) | [14-machine-learning-genai/](14-machine-learning-genai/) | 6 | ✅ |
-| 15 | Other Services & Chiến lược làm bài (phần lớn ⛔) | [15-other-services/](15-other-services/) | 7 | ✅ |
-| 16 | 🆕 **Bổ sung SAP-C03** (multi-tenant, Roles Anywhere, Verified Access/Permissions, Security Lake, Cloud WAN, IPv6, MemoryDB, Clean Rooms, Database SP, snapshot lock, CFN Hooks, Application Signals, RUM…) | [16-c03-bo-sung/](16-c03-bo-sung/) | 3–7 (thứ 7) | ✅ |
-| 🎯 | **Mock Exam 75 câu (như thi thật)** | [../mock-exam/](../mock-exam/) | 7–9 | ✅ |
+| 11 | Cost Control | [11-cost-control/](11-cost-control/) | 4 | ✅ |
+| 12 | Migration & Disaster Recovery | [12-migration-dr/](12-migration-dr/) | 4–5 | ✅ |
+| 13 | VPC & Networking | [13-vpc/](13-vpc/) | 5 | ✅ |
+| 14 | Machine Learning & GenAI (🆕 Bedrock, AgentCore) | [14-machine-learning-genai/](14-machine-learning-genai/) | 5 | ✅ |
+| 15 | Other Services & Chiến lược làm bài (phần lớn ⛔) | [15-other-services/](15-other-services/) | 6 | ✅ |
+| 16 | 🆕 **Bổ sung SAP-C03** (multi-tenant, Roles Anywhere, Verified Access/Permissions, Security Lake, Cloud WAN, IPv6, MemoryDB, Clean Rooms, Database SP, snapshot lock, CFN Hooks, Application Signals, RUM…) | [16-c03-bo-sung/](16-c03-bo-sung/) | 1–6 | ✅ |
+| 🎯 | **Mock Exam 75 câu (như thi thật)** | [../mock-exam/](../mock-exam/) | 6–8 | ✅ |

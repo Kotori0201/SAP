@@ -1,48 +1,48 @@
-# Lịch thi thử SAP-C03
+# Lịch thi thử SAP-C03 (bản sửa 10/12/2026)
 
 > Thời gian thi thử **không tính** vào lịch ôn tập — tự cân đối thêm.
 > Đề full: **75 câu / 180 phút** (~2.4 phút/câu). Mục tiêu đạt: **≥ 75%**.
+> Lịch khớp với [`01-lo-trinh-on-tap.md`](01-lo-trinh-on-tap.md): học xong kiến thức **17/01**, thi phương án A **30/01/2027**, phương án B **20–27/02/2027**.
 
 ## Lịch
 
 | # | Ngày đề xuất | Loại | Thời lượng | Mục tiêu | Ghi chú |
 |---|---|---|---|---|---|
-| 0 | 29/11 (CN, cuối tuần 1) | Mini-test chẩn đoán | 25 câu / 60' | Không đặt mục tiêu | Biết mình đang ở đâu, chọn domain cần chú ý |
-| 1 | 13/12 (CN, cuối tuần 3) | Mini-test | 30 câu / 70' | ≥ 55% | Chủ đề IAM, security, networking |
-| 2 | 27–28/12 (cuối tuần 5) | **Đề full #1** | 180' | ≥ 60% | Sau khi hoàn thành khóa Stephane. Có thể chia 2 lần (38 + 37 câu) |
-| 3 | 10/01 (CN, cuối tuần 7) | **Đề full #2** | 180' | ≥ 70% | **Làm liền 180 phút** để luyện sức bền |
-| 4 | 17/01 (CN, cuối tuần 8) | **Đề full #3** | 180' | ≥ 75% | Mô phỏng như thi thật (giờ giấc, không tra cứu) |
-| 5 | 20/01 (T4, tùy chọn) | Đề full #4 hoặc đề đã sai | 180' | ≥ 80% | Chỉ làm nếu đề #3 < 75% |
+| 1 | CN 20/12 (tối, cuối tuần 2) | Mini-test | 30 câu / 70' | ≥ 55% | Phạm vi section 01–05 (identity, security, compute, storage, caching). Dùng ON-TAP các section hoặc đề Udemy lọc theo chủ đề |
+| 2 | CN 03/01 (tối, cuối tuần 4) | Mini-test | 30 câu / 70' | ≥ 60% | Phạm vi section 06–11 |
+| 3 | CN 17/01 (tối, cuối tuần 6) | **Đề full #1** | 180' | ≥ 65% | Ngay sau khi học xong kiến thức. Dùng [`mock-exam/`](mock-exam/) trong repo |
+| 4 | CN 24/01 (cuối tuần 7) | **Đề full #2** | 180' | ≥ 75% | **Làm liền 180 phút** để luyện sức bền |
+| 5 | T3 26/01 (tối) | **Đề full #3** | 180' | ≥ 75% | Mô phỏng như thi thật (giờ giấc, không tra cứu) |
+| 6 | *(chỉ phương án B)* 15–19/02 | Đề full #4 hoặc làm lại câu sai | 180' | ≥ 80% | Trước khi thi sau Tết |
 
 ## Sau mỗi đề
 
 1. Chữa **tất cả** câu — kể cả câu đúng nhưng đoán.
 2. Ghi vào `notes/mistakes.md`: *câu hỏi tóm tắt → đáp án đúng → vì sao mình chọn sai → từ khóa ràng buộc bị bỏ qua*.
-3. Cập nhật bảng điểm bên dưới và dùng kết quả để chọn domain yếu cho **Tuần 8**.
+3. Cập nhật bảng điểm bên dưới; Đề #1 dùng để chọn domain yếu cho **Tuần 7**.
 
 ## Quy tắc quyết định ngày thi
 
-- Đề #2 và #3 **≥ 75%** → thi đúng hạn **23/01/2027**.
-- **65–75%** → cân nhắc dời 1 tuần (~30/01).
-- **< 65%** → dời 1–2 tuần, nhưng cố thi **trước Tết Nguyên Đán (06/02/2027)**.
+- Đề #2 **và** #3 **≥ 75%** → **thi T7 30/01/2027** (phương án A).
+- **65–75%** → dời sang phương án B, thi **20–23/02** sau 1 tuần ôn domain yếu.
+- **< 65%** → phương án B, thi **24–27/02**; tận dụng 30/01–05/02 và 15–19/02 để ôn lại domain yếu.
+- Không thi sau **27/02/2027** để vẫn kịp trước tháng 3 (chừa 1 ngày nếu phải đổi lịch).
 
 ## Nguồn đề gợi ý
 
-- 🎯 **Mock exam tự biên soạn trong repo**: [`mock-exam/`](mock-exam/) – dùng cho **Đề full #1** (27–28/12) hoặc làm thêm
-
-
+- 🎯 **Mock exam tự biên soạn trong repo**: [`mock-exam/`](mock-exam/) – đã cân theo trọng số C03 (19/19/11/11/15) – dùng cho **Đề full #1**
 - Bộ đề SAP của Stephane Maarek trên Udemy (Samsung U / Udemy Business) — viết cho C02, dùng cho kiến thức cốt lõi
-- Tutorials Dojo SAP practice exams (C02, đã thông báo cập nhật C03)
+- Tutorials Dojo SAP practice exams (kiểm tra bản đã cập nhật C03)
 - AWS Skill Builder — Official Practice Question Set cho SAP-C03 (kiểm tra đã phát hành chưa)
 - ⚠️ Đề "C03" trên thị trường còn rất mới, chất lượng chưa được kiểm chứng — dùng có chọn lọc
 
 ## Bảng điểm
 
-| # | Ngày làm | Điểm | D1 Cloud-native | D2 Security | D3 Cost | D4 Resilience/Migration | D5 OpEx | Nhận xét |
+| # | Ngày làm | Điểm | D1 Kiến trúc | D2 Security | D3 Cost | D4 Resilience/Migration | D5 OpEx | Nhận xét |
 |---|---|---|---|---|---|---|---|---|
-| 0 | | | | | | | | |
 | 1 | | | | | | | | |
 | 2 | | | | | | | | |
 | 3 | | | | | | | | |
 | 4 | | | | | | | | |
 | 5 | | | | | | | | |
+| 6 | | | | | | | | |
