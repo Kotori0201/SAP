@@ -29,3 +29,4 @@ Mỗi section của khóa Stephane Maarek là **một thư mục riêng**. Trong
 | 15 | Other Services & Chiến lược làm bài (phần lớn ⛔) | [15-other-services/](15-other-services/) | 6 | ✅ |
 | 16 | 🆕 **Bổ sung SAP-C03** (multi-tenant, Roles Anywhere, Verified Access/Permissions, Security Lake, Cloud WAN, IPv6, MemoryDB, Clean Rooms, Database SP, snapshot lock, CFN Hooks, Application Signals, RUM…) | [16-c03-bo-sung/](16-c03-bo-sung/) | 1–6 | ✅ |
 | 🎯 | **Mock Exam 75 câu (như thi thật)** | [../mock-exam/](../mock-exam/) | 6–8 | ✅ |
+| 🎯 | **Mock Exam #2 – 75 câu tiếng Anh** | [../mock-exam-2/](../mock-exam-2/) | 7 | ✅ |

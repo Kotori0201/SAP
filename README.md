@@ -9,6 +9,7 @@ Lộ trình ôn thi SAP-C03 cho người đã có SAA. Bản sửa 10/12/2026: h
 | [`notes/mistakes.md`](notes/mistakes.md) | Sổ ghi lỗi sai khi luyện đề |
 | [`knowledge/`](knowledge/) | Tổng hợp kiến thức 16 section (định nghĩa, tổng kết, 20 câu ôn tập mỗi section) + [so sánh C02/C03](knowledge/00-sap-c02-vs-c03.md) |
 | [`mock-exam/`](mock-exam/) | 🎯 **Mock exam 75 câu / 180 phút** như thi thật, có đáp án & giải thích |
+| [`mock-exam-2/`](mock-exam-2/) | 🎯 **Mock exam #2 – 75 câu tiếng Anh** (giải thích tiếng Việt), không trùng đề #1 |
 
 ## Thông tin kỳ thi
 
