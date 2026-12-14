@@ -5,6 +5,7 @@
 | [DE-THI.md](DE-THI.md) | **75 câu hỏi tình huống bằng tiếng Anh**, không kèm đáp án |
 | [PHIEU-TRA-LOI.md](PHIEU-TRA-LOI.md) | Phiếu ghi đáp án, đánh dấu 🚩, tổng kết theo domain |
 | [DAP-AN.md](DAP-AN.md) | Bảng đáp án, **chấm điểm theo domain**, giải thích **tiếng Việt** từng câu kèm link ôn lại |
+| [LUYEN-TAP.md](LUYEN-TAP.md) | 🧩 **Luyện từng câu**: đáp án & giải thích ẩn ngay dưới mỗi câu (bấm để mở), có mục lục theo domain |
 
 ## Khác gì so với Mock Exam #1
 
